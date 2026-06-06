@@ -1,0 +1,61 @@
+{
+  "model": "qwen2.5:1.5b",
+  "results": [
+    {
+      "id": "01_chunk",
+      "converged": true,
+      "iters": 1,
+      "tokens": 287,
+      "guardrail_hits": 0
+    },
+    {
+      "id": "02_roman",
+      "converged": false,
+      "iters": 4,
+      "tokens": 4676,
+      "guardrail_hits": 0
+    },
+    {
+      "id": "03_flatten",
+      "converged": true,
+      "iters": 1,
+      "tokens": 290,
+      "guardrail_hits": 0
+    },
+    {
+      "id": "04_slugify",
+      "converged": false,
+      "iters": 4,
+      "tokens": 4148,
+      "guardrail_hits": 0
+    },
+    {
+      "id": "05_merge_intervals",
+      "converged": true,
+      "iters": 1,
+      "tokens": 448,
+      "guardrail_hits": 0
+    },
+    {
+      "id": "06_caesar",
+      "converged": true,
+      "iters": 1,
+      "tokens": 380,
+      "guardrail_hits": 0
+    },
+    {
+      "id": "07_format_duration",
+      "converged": true,
+      "iters": 1,
+      "tokens": 417,
+      "guardrail_hits": 0
+    },
+    {
+      "id": "08_most_common_char",
+      "converged": true,
+      "iters": 1,
+      "tokens": 376,
+      "guardrail_hits": 0
+    }
+  ]
+}

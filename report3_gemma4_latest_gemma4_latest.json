@@ -1,0 +1,86 @@
+{
+  "gen": "gemma4:latest",
+  "exec": "gemma4:latest",
+  "results": [
+    {
+      "id": "01_chunk",
+      "converged_gen": true,
+      "passes_reference": true,
+      "false_done": false,
+      "n_gen_tests": 8,
+      "n_ref_tests": 5,
+      "iters": 1,
+      "tokens": 3121
+    },
+    {
+      "id": "02_roman",
+      "converged_gen": true,
+      "passes_reference": true,
+      "false_done": false,
+      "n_gen_tests": 6,
+      "n_ref_tests": 6,
+      "iters": 1,
+      "tokens": 3735
+    },
+    {
+      "id": "03_flatten",
+      "converged_gen": false,
+      "passes_reference": true,
+      "false_done": false,
+      "n_gen_tests": 12,
+      "n_ref_tests": 5,
+      "iters": 4,
+      "tokens": 7834
+    },
+    {
+      "id": "04_slugify",
+      "converged_gen": false,
+      "passes_reference": false,
+      "false_done": false,
+      "n_gen_tests": 12,
+      "n_ref_tests": 6,
+      "iters": 4,
+      "tokens": 11598
+    },
+    {
+      "id": "05_merge_intervals",
+      "converged_gen": false,
+      "passes_reference": false,
+      "false_done": false,
+      "n_gen_tests": 11,
+      "n_ref_tests": 5,
+      "iters": 4,
+      "tokens": 15275
+    },
+    {
+      "id": "06_caesar",
+      "converged_gen": true,
+      "passes_reference": true,
+      "false_done": false,
+      "n_gen_tests": 12,
+      "n_ref_tests": 6,
+      "iters": 1,
+      "tokens": 3642
+    },
+    {
+      "id": "07_format_duration",
+      "converged_gen": false,
+      "passes_reference": false,
+      "false_done": false,
+      "n_gen_tests": 12,
+      "n_ref_tests": 6,
+      "iters": 4,
+      "tokens": 15253
+    },
+    {
+      "id": "08_most_common_char",
+      "converged_gen": true,
+      "passes_reference": true,
+      "false_done": false,
+      "n_gen_tests": 10,
+      "n_ref_tests": 5,
+      "iters": 1,
+      "tokens": 3050
+    }
+  ]
+}

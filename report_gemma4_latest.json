@@ -1,0 +1,61 @@
+{
+  "model": "gemma4:latest",
+  "results": [
+    {
+      "id": "01_chunk",
+      "converged": true,
+      "iters": 1,
+      "tokens": 1183,
+      "guardrail_hits": 0
+    },
+    {
+      "id": "02_roman",
+      "converged": true,
+      "iters": 1,
+      "tokens": 1821,
+      "guardrail_hits": 0
+    },
+    {
+      "id": "03_flatten",
+      "converged": true,
+      "iters": 1,
+      "tokens": 1112,
+      "guardrail_hits": 0
+    },
+    {
+      "id": "04_slugify",
+      "converged": true,
+      "iters": 1,
+      "tokens": 1805,
+      "guardrail_hits": 0
+    },
+    {
+      "id": "05_merge_intervals",
+      "converged": true,
+      "iters": 1,
+      "tokens": 1593,
+      "guardrail_hits": 0
+    },
+    {
+      "id": "06_caesar",
+      "converged": true,
+      "iters": 1,
+      "tokens": 1278,
+      "guardrail_hits": 0
+    },
+    {
+      "id": "07_format_duration",
+      "converged": true,
+      "iters": 1,
+      "tokens": 1558,
+      "guardrail_hits": 0
+    },
+    {
+      "id": "08_most_common_char",
+      "converged": true,
+      "iters": 1,
+      "tokens": 1199,
+      "guardrail_hits": 0
+    }
+  ]
+}

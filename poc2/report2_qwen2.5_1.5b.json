@@ -1,0 +1,83 @@
+{
+  "model": "qwen2.5:1.5b",
+  "results": [
+    {
+      "id": "A_slug_trim",
+      "recall": true,
+      "converged": false,
+      "regression_seen": false,
+      "iters": 4,
+      "tokens": 4214,
+      "bad_format": 4,
+      "top": [
+        "text.py",
+        "validation.py"
+      ]
+    },
+    {
+      "id": "B_truncate_short",
+      "recall": true,
+      "converged": false,
+      "regression_seen": false,
+      "iters": 4,
+      "tokens": 5070,
+      "bad_format": 4,
+      "top": [
+        "text.py",
+        "numbers.py"
+      ]
+    },
+    {
+      "id": "C_clamp_floor",
+      "recall": true,
+      "converged": false,
+      "regression_seen": false,
+      "iters": 4,
+      "tokens": 5390,
+      "bad_format": 4,
+      "top": [
+        "numbers.py",
+        "validation.py"
+      ]
+    },
+    {
+      "id": "D_bytes_integer",
+      "recall": true,
+      "converged": false,
+      "regression_seen": false,
+      "iters": 4,
+      "tokens": 5528,
+      "bad_format": 4,
+      "top": [
+        "numbers.py",
+        "dates.py"
+      ]
+    },
+    {
+      "id": "E_dedupe_order",
+      "recall": true,
+      "converged": false,
+      "regression_seen": false,
+      "iters": 4,
+      "tokens": 4322,
+      "bad_format": 4,
+      "top": [
+        "collections_.py",
+        "numbers.py"
+      ]
+    },
+    {
+      "id": "F_duration_combined",
+      "recall": true,
+      "converged": false,
+      "regression_seen": false,
+      "iters": 4,
+      "tokens": 5104,
+      "bad_format": 4,
+      "top": [
+        "dates.py",
+        "numbers.py"
+      ]
+    }
+  ]
+}
