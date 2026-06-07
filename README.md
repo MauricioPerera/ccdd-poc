@@ -15,6 +15,7 @@ reutilizable (Ollama + `unittest`, sin dependencias).
 | **[#2](poc2/README.md)** | ¿localiza + edita sin romper, en un codebase? | Sí (retrieval fácil) | gemma4 **100%** · 1.5b **0%** (colapsa editando) |
 | **[#2b](poc2b/README.md)** | ¿dónde rompe la localización? | En la **localización**, no el ejecutor | recall@1 66% **techa** la convergencia |
 | **[#3](README_POC3.md)** | ¿el techo es la calidad de la spec? | **Sí**: tests generados por par tiran 100%→**62%** | tests rotos / contradictorios |
+| **[#4](README_POC4.md)** | ¿se puede gatear la calidad de los tests? | Sí (híbrido): determinista caza lo roto; lo semántico exige **modelo fuerte o humano** (gemma4 lo dejó pasar, kimi lo cazó) | — |
 
 ## El veredicto
 
